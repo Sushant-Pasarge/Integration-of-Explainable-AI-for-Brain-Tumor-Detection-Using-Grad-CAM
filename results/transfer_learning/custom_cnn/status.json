@@ -1,0 +1,10 @@
+{
+  "model": "custom_cnn",
+  "status": "complete",
+  "updated_at": "2026-11-29T14:10:58.147672+00:00",
+  "checkpoint": "models\\model_38",
+  "eval_metrics": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\custom_cnn\\eval_metrics.json",
+  "eval_images": 1600,
+  "accuracy": 0.946875,
+  "macro_f1": 0.9452795183119496
+}

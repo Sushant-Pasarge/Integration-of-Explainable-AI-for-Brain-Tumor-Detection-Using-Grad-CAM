@@ -1,0 +1,147 @@
+{
+  "model": "alexnet",
+  "status": "complete",
+  "checkpoint": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\models\\alexnet_brain_mri.pth",
+  "pretrained": true,
+  "training_mode": "imagenet_pretrained",
+  "pretrained_warning": null,
+  "test_dir": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\Dataset\\Testing",
+  "eval_images": 1600,
+  "class_names": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "accuracy": 0.80375,
+  "precision": {
+    "macro": 0.8040969263972895,
+    "weighted": 0.8040969263972895
+  },
+  "recall": {
+    "macro": 0.80375,
+    "weighted": 0.80375
+  },
+  "f1": {
+    "macro": 0.7989451673785569,
+    "weighted": 0.7989451673785569
+  },
+  "per_class": [
+    {
+      "class": "glioma",
+      "support": 400,
+      "precision": 0.8338557993730408,
+      "recall": 0.665,
+      "f1": 0.7399165507649513
+    },
+    {
+      "class": "meningioma",
+      "support": 400,
+      "precision": 0.7131578947368421,
+      "recall": 0.6775,
+      "f1": 0.6948717948717948
+    },
+    {
+      "class": "notumor",
+      "support": 400,
+      "precision": 0.7995951417004049,
+      "recall": 0.9875,
+      "f1": 0.883668903803132
+    },
+    {
+      "class": "pituitary",
+      "support": 400,
+      "precision": 0.8697788697788698,
+      "recall": 0.885,
+      "f1": 0.8773234200743495
+    }
+  ],
+  "classification_report": {
+    "glioma": {
+      "precision": 0.8338557993730408,
+      "recall": 0.665,
+      "f1-score": 0.7399165507649513,
+      "support": 400.0
+    },
+    "meningioma": {
+      "precision": 0.7131578947368421,
+      "recall": 0.6775,
+      "f1-score": 0.6948717948717948,
+      "support": 400.0
+    },
+    "notumor": {
+      "precision": 0.7995951417004049,
+      "recall": 0.9875,
+      "f1-score": 0.883668903803132,
+      "support": 400.0
+    },
+    "pituitary": {
+      "precision": 0.8697788697788698,
+      "recall": 0.885,
+      "f1-score": 0.8773234200743495,
+      "support": 400.0
+    },
+    "accuracy": 0.80375,
+    "macro avg": {
+      "precision": 0.8040969263972895,
+      "recall": 0.80375,
+      "f1-score": 0.7989451673785569,
+      "support": 1600.0
+    },
+    "weighted avg": {
+      "precision": 0.8040969263972895,
+      "recall": 0.80375,
+      "f1-score": 0.7989451673785569,
+      "support": 1600.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      266,
+      77,
+      39,
+      18
+    ],
+    [
+      43,
+      271,
+      52,
+      34
+    ],
+    [
+      2,
+      2,
+      395,
+      1
+    ],
+    [
+      8,
+      30,
+      8,
+      354
+    ]
+  ],
+  "roc_auc_ovr": {
+    "glioma": 0.88790625,
+    "meningioma": 0.888575,
+    "notumor": 0.9854437500000001,
+    "pituitary": 0.9833354166666666
+  },
+  "roc_auc_ovr_macro": 0.9363151041666666,
+  "average_precision": {
+    "per_class": {
+      "glioma": 0.8325632231184991,
+      "meningioma": 0.7409310180355348,
+      "notumor": 0.9466958907830922,
+      "pituitary": 0.9485465207214369
+    },
+    "macro": 0.8671841631646408
+  },
+  "plots": {
+    "confusion_matrix": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\alexnet\\confusion_matrix.png",
+    "roc_auc": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\alexnet\\roc_auc.png",
+    "precision_recall": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\alexnet\\precision_recall.png",
+    "prediction_probabilities": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\alexnet\\prediction_probabilities.csv",
+    "true_labels": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\alexnet\\true_labels.csv"
+  }
+}

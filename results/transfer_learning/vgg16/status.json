@@ -1,0 +1,13 @@
+{
+  "model": "vgg16",
+  "status": "complete",
+  "updated_at": "2026-12-01T16:07:42.562846+00:00",
+  "checkpoint": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\models\\vgg16_brain_mri.pth",
+  "eval_metrics": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\vgg16\\eval_metrics.json",
+  "eval_images": 1600,
+  "accuracy": 0.790625,
+  "macro_f1": 0.7878581214442788,
+  "pretrained": true,
+  "training_mode": "imagenet_pretrained",
+  "pretrained_warning": null
+}

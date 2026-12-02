@@ -1,0 +1,13 @@
+{
+  "model": "alexnet",
+  "status": "complete",
+  "updated_at": "2026-12-01T15:29:52.777047+00:00",
+  "checkpoint": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\models\\alexnet_brain_mri.pth",
+  "eval_metrics": "E:\\BrainMRI-Tumor-Classifier-Pytorch-main\\BrainMRI-Tumor-Classifier-Pytorch-main\\results\\transfer_learning\\alexnet\\eval_metrics.json",
+  "eval_images": 1600,
+  "accuracy": 0.80375,
+  "macro_f1": 0.7989451673785569,
+  "pretrained": true,
+  "training_mode": "imagenet_pretrained",
+  "pretrained_warning": null
+}
